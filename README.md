@@ -1,7 +1,7 @@
 <!-- GitHub Profile README -->
 
 <h1 align="center">Hi 👋, I'm Roland Elaigwu</h1>
-<h3 align="center">Backend Developer | Python Enthusiast | Software Engineering Learner</h3>
+<h3 align="center">Aspiring Full-Stack Developer | Backend Development & Web Application Security</h3>
 
 <p align="center">
   <a href="https://github.com/rolandelaigwu6-ui">
@@ -13,71 +13,108 @@
 
 ## 👨‍💻 About Me
 
-I'm a passionate developer focused on building reliable, secure, and scalable software applications.
+I'm a developer building toward full-stack software development, with a current focus on backend engineering, programming fundamentals, and web application security.
 
-I enjoy solving problems, exploring backend technologies, and improving my programming skills through hands-on projects.
+Since 2024, I've been developing my skills through structured learning, hands-on projects, and practical website development. I enjoy understanding how applications work, solving problems, and building software that is useful, maintainable, and more secure.
 
-- 🔭 Currently working on backend development projects
-- 🌱 Learning Python, FastAPI, REST APIs, and Golang
-- 💡 Interested in software engineering, API development, and cybersecurity
-- 🤝 Open to collaborating on interesting development projects
-- 🎯 Goal: Become a highly skilled software engineer
-- ⚡ Fun fact: I believe consistency and problem-solving are essential to becoming a great developer
+- 🎯 **Career goal:** Full-Stack Developer Internship
+- 💻 **Current focus:** Python, Go, backend development, frontend development, and application security
+- 🔐 **Security practice:** Web application vulnerability testing and introductory penetration-testing workflows using tools such as Burp Suite and Nmap
+- 🧪 **Project work:** A web vulnerability scanner and website projects for a client and an NGO
+- 📚 **Learning approach:** Building projects, testing what I learn, and improving through feedback
 
----
-
-## 🛠️ Tech Stack
-
-### Programming Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-
-### Backend Development
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-02569B?style=for-the-badge)
-
-### Tools & Technologies
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+I am still growing as an engineer and aim to represent my experience honestly. My strongest current interests are backend development and cybersecurity, while I continue developing the broader skills needed for full-stack work.
 
 ---
 
-## 🚀 What I'm Currently Learning
+## 🛠️ Skills
 
-- Building RESTful APIs with FastAPI
-- Backend authentication and security
-- Dynamic routing and request handling
-- Python virtual environments and package management
-- Golang programming and computational thinking
-- Writing clean, maintainable, and reusable code
+The proficiency labels below reflect the levels I have reported and had verified in my Learn2Earn profile.
+
+| Area | Current level |
+| --- | --- |
+| Python | Intermediate |
+| Go (Golang) | Intermediate |
+| Frontend Development | Intermediate |
+| Backend Development | Basic |
+| Cybersecurity | Intermediate |
+
+### Programming & Web Technologies
+
+- **Languages:** Python, Go
+- **Backend:** FastAPI, REST API development and concepts
+- **Frontend:** Frontend development and responsive website work
+- **Additional practice:** Flask, React, and Django
+- **Tools:** Git, GitHub, Linux, VS Code
+- **Database exposure:** MySQL
+
+### Cybersecurity Practice
+
+- Web application vulnerability testing
+- Practical use of Burp Suite and Nmap
+- Identifying and investigating common website security weaknesses
+- Developing a web vulnerability scanner project
+
+These are practical learning areas; I do not present them as professional security certifications or independent production penetration-testing engagements.
 
 ---
 
-## 🎯 My Development Philosophy
+## 🚀 Selected Projects & Practical Work
 
-> Great software engineering is not just about writing code. It's about understanding problems, designing solutions, and continuously improving.
+### Web Vulnerability Scanner
+A project intended to check websites for different kinds of vulnerabilities and help identify potential security weaknesses.
 
-I believe in learning by building, experimenting, and collaborating with other developers.
+### Website for Hon. Dr. Nelson Alapa
+Built a website for Hon. Dr. Nelson Alapa to support his online presence.
+
+- Website: [nelsonalapa.com](https://nelsonalapa.com)
+
+### Website for an NGO
+Built a website for an NGO as part of my practical website development experience.
+
+### CampusFlow — Technical Support Ticket Manager
+Contributed to a collaborative Python command-line project for managing campus technical-support tickets.
+
+- My documented contribution includes ticket assignment, lifecycle workflow, work queues, reporting, and related tests.
+- Repository: [campusflow-next](https://github.com/rolandelaigwu6-ui/campusflow-next)
+
+### Personal Portfolio
+I am developing my portfolio as a place to present my work and ongoing growth as a developer.
+
+- Repository: [roland-portfolio](https://github.com/rolandelaigwu6-ui/roland-portfolio)
+
+---
+
+## 📚 What I'm Currently Improving
+
+- Building and understanding RESTful APIs with Python and FastAPI
+- Backend authentication, authorization, and application security
+- Go programming and problem-solving
+- Frontend implementation and responsive user interfaces
+- Web application testing and secure coding practices
+- Writing readable, maintainable, and reusable code
+
+---
+
+## 🎓 Education
+
+**Destiny Academy**
+
+I have completed my studies at Destiny Academy. I do not list a specific course or technical qualification because I have not identified one to include.
 
 ---
 
 ## 🤝 Connect With Me
 
-<p align="center">
-  <a href="https://github.com/rolandelaigwu6-ui">
-    <img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+- **GitHub:** [rolandelaigwu6-ui](https://github.com/rolandelaigwu6-ui)
+- **Email:** rolandelaigwu6@gmail.com
+
+I am open to learning opportunities, constructive feedback, and collaboration on suitable software development projects.
 
 ---
 
-<p align="center">
-  ⭐ <b>Keep Learning. Keep Building. Keep Growing.</b> ⭐
-</p>
+> Great software is built by understanding problems, learning continuously, and taking responsibility for the quality and security of the solutions we create.
 
 <p align="center">
-  Made with ❤️ by <a href="https://github.com/rolandelaigwu6-ui">Roland Elaigwu</a>
+  ⭐ <b>Keep Learning. Keep Building. Keep Growing.</b> ⭐
 </p>
