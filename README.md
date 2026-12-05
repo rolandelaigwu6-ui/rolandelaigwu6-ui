@@ -61,31 +61,48 @@ These are practical learning areas; I do not present them as professional securi
 
 ## 🚀 Selected Projects & Practical Work
 
+### Udo Tailor — Live Web Application
+Independently developed and launched a Flask-based catalogue application for a tailoring business. It supports browsing designs, liking designs, expressing interest, contacting the tailor, and an admin area for catalogue management and activity reporting.
+
+- **Status:** Live
+- **Repository:** [udo-tailor-web](https://github.com/rolandelaigwu6-ui/udo-tailor-web)
+
+### Christian Educators Global Network — Live Web Application
+Independently developed and launched the Christian Educators Global Network website and its supporting API.
+
+- **Status:** Live
+- **Repository:** [christian_educators](https://github.com/rolandelaigwu6-ui/christian_educators)
+
+### Roland Portfolio — Full-Stack Portfolio Platform
+Building a personal portfolio platform with a public website and private content-management studio.
+
+- **Stack:** Next.js, React, TypeScript, Tailwind CSS, Python, FastAPI, PostgreSQL
+- **Repository:** [roland-portfolio](https://github.com/rolandelaigwu6-ui/roland-portfolio)
+
 ### Web Vulnerability Scanner
 A web security project designed to check websites for different kinds of vulnerabilities and help identify potential security weaknesses.
 
-**Status:** Currently being improved and refined. The project source code and public showcase are intentionally not available yet; I plan to make them visible at the final stage, once the project is ready for release.
+- **Status:** Currently being improved and refined. The source code and public showcase will be made visible at the final stage, once the project is ready for release.
 
-### Website for Hon. Dr. Nelson Alapa
-Built a website for Hon. Dr. Nelson Alapa to support his online presence.
+### Synthetic Media Lab
+A research and development project exploring image processing and synthetic-media workflows.
 
-- Website: [nelsonalapa.com](https://nelsonalapa.com)
-
-### Website for an NGO
-Built a website for an NGO as part of my practical website development experience.
+- **Status:** In development; not presented as a completed or launched product.
+- **Repository:** [ai_video_swap](https://github.com/rolandelaigwu6-ui/ai_video_swap)
 
 ### CampusFlow — Technical Support Ticket Manager
 Contributed to a collaborative Python command-line project for managing campus technical-support tickets.
 
 - My documented contribution includes ticket assignment, lifecycle workflow, work queues, reporting, and related tests.
-- Repository: [campusflow-next](https://github.com/rolandelaigwu6-ui/campusflow-next)
+- **Repository:** [campusflow-next](https://github.com/rolandelaigwu6-ui/campusflow-next)
 
-### Personal Portfolio
-I am developing my portfolio as a place to present my work and ongoing growth as a developer.
+### Website for Hon. Dr. Nelson Alapa
+Developed a website for Hon. Dr. Nelson Alapa to support his online presence.
 
-- Repository: [roland-portfolio](https://github.com/rolandelaigwu6-ui/roland-portfolio)
+- Website: [nelsonalapa.com](https://nelsonalapa.com)
 
----
+### NGO Website
+Developed a website for an NGO as part of my practical website development experience.
 
 ## 📚 What I'm Currently Improving
 
