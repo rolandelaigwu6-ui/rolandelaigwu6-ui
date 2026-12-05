@@ -1,139 +1,154 @@
-<!-- GitHub Profile README -->
+<!-- Profile README for rolandelaigwu6-ui -->
 
-<h1 align="center">Hi 👋, I'm Roland Elaigwu</h1>
-<h3 align="center">Aspiring Full-Stack Developer | Backend Development & Web Application Security</h3>
+<div align="center">
 
-<p align="center">
-  <a href="https://github.com/rolandelaigwu6-ui">
-    <img src="https://komarev.com/ghpvc/?username=rolandelaigwu6-ui&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
-  </a>
-</p>
+# Roland Elaigwu
 
----
+### Full-Stack Developer in Progress · Python & Go · Web Application Security
 
-## 👨‍💻 About Me
+Building practical web applications, strengthening engineering fundamentals, and learning to make software more reliable and secure.
 
-I'm a developer building toward full-stack software development, with a current focus on backend engineering, programming fundamentals, and web application security.
+[![GitHub](https://img.shields.io/badge/GitHub-rolandelaigwu6--ui-181717?style=for-the-badge&logo=github)](https://github.com/rolandelaigwu6-ui)
+[![Email](https://img.shields.io/badge/Email-Contact%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rolandelaigwu6@gmail.com)
+[![Profile views](https://komarev.com/ghpvc/?username=rolandelaigwu6-ui&style=for-the-badge&color=0e75b6)](https://github.com/rolandelaigwu6-ui)
 
-Since 2024, I've been developing my skills through structured learning, hands-on projects, and practical website development. I enjoy understanding how applications work, solving problems, and building software that is useful, maintainable, and more secure.
-
-- 🎯 **Career goal:** Full-Stack Developer Internship
-- 💻 **Current focus:** Python, Go, backend development, frontend development, and application security
-- 🔐 **Security practice:** Web application vulnerability testing and introductory penetration-testing workflows using tools such as Burp Suite and Nmap
-- 🧪 **Project work:** A web vulnerability scanner currently undergoing further development and improvement, alongside website projects for a client and an NGO
-- 📚 **Learning approach:** Building projects, testing what I learn, and improving through feedback
-
-I am still growing as an engineer and aim to represent my experience honestly. My strongest current interests are backend development and cybersecurity, while I continue developing the broader skills needed for full-stack work.
+</div>
 
 ---
 
-## 🛠️ Skills
+## 👋 A little about me
 
-The proficiency labels below reflect the levels I have reported and had verified in my Learn2Earn profile.
+I’m a software developer building my path toward full-stack engineering. Since 2024, I’ve been learning by writing code, solving problems, and turning ideas into working applications.
 
-| Area | Current level |
-| --- | --- |
+I’m particularly interested in **backend development, Python, Go, and web application security**. I enjoy understanding how systems fit together—from the user interface and API to the data and security decisions behind an application.
+
+- 🚀 **Career direction:** Full-Stack Development
+- 🧠 **Currently strengthening:** Python, Go, APIs, databases, and software design
+- 🔐 **Security interests:** Web vulnerability testing and secure application development
+- 🧰 **How I learn:** Build, test, debug, document, and improve
+- 🤝 **Open to:** Internship opportunities, meaningful collaboration, and constructive feedback
+
+I value honest progress. I distinguish between projects that are live, projects still being developed, and skills I am actively learning.
+
+## 🧩 Skills & tools
+
+The levels below reflect the skill levels recorded in my Learn2Earn profile.
+
+| Skill area | Current level |
+|---|---|
 | Python | Intermediate |
-| Go (Golang) | Intermediate |
-| Frontend Development | Intermediate |
-| Backend Development | Basic |
+| Go | Intermediate |
+| Frontend development | Intermediate |
+| Backend development | Basic |
 | Cybersecurity | Intermediate |
 
-### Programming & Web Technologies
+<div align="center">
 
-- **Languages:** Python, Go
-- **Backend:** FastAPI, REST API development and concepts
-- **Frontend:** Frontend development and responsive website work
-- **Additional practice:** Flask, React, and Django
-- **Tools:** Git, GitHub, Linux, VS Code
-- **Database exposure:** MySQL
+**Languages**
 
-### Cybersecurity Practice
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
-- Web application vulnerability testing
-- Practical use of Burp Suite and Nmap
-- Identifying and investigating common website security weaknesses
-- Developing and improving a web vulnerability scanner
+**Frameworks & web development**
 
-These are practical learning areas; I do not present them as professional security certifications or independent production penetration-testing engagements.
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
----
+**Tools & security practice**
 
-## 🚀 Selected Projects & Practical Work
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-214478?style=for-the-badge)
 
-### Udo Tailor — Live Web Application
-Independently developed and launched a Flask-based catalogue application for a tailoring business. It supports browsing designs, liking designs, expressing interest, contacting the tailor, and an admin area for catalogue management and activity reporting.
+</div>
 
-- **Status:** Live
-- **Repository:** [udo-tailor-web](https://github.com/rolandelaigwu6-ui/udo-tailor-web)
+My security practice includes exploring web application weaknesses and using tools such as Burp Suite and Nmap in learning and testing environments. These are practical learning areas, not a claim of professional security certification.
 
-### Christian Educators Global Network — Live Web Application
-Independently developed and launched the Christian Educators Global Network website and its supporting API.
+## 🚀 Featured work
 
-- **Status:** Live
-- **Repository:** [christian_educators](https://github.com/rolandelaigwu6-ui/christian_educators)
+A selection of projects that reflect my practical development experience. Project status is stated clearly.
 
-### Roland Portfolio — Full-Stack Portfolio Platform
-Building a personal portfolio platform with a public website and private content-management studio.
+### 🧵 Udo Tailor — Live
 
-- **Stack:** Next.js, React, TypeScript, Tailwind CSS, Python, FastAPI, PostgreSQL
-- **Repository:** [roland-portfolio](https://github.com/rolandelaigwu6-ui/roland-portfolio)
+A Flask-powered tailoring catalogue where visitors can explore designs, like favourites, express interest, and contact the tailor. It also includes a protected admin area for catalogue management and activity reporting.
 
-### Web Vulnerability Scanner
-A web security project designed to check websites for different kinds of vulnerabilities and help identify potential security weaknesses.
+- **Built with:** Python, Flask, SQLite, Supabase
+- **Live website:** [udo-tailor.onrender.com](https://udo-tailor.onrender.com)
+- **Source code:** [View repository](https://github.com/rolandelaigwu6-ui/udo-tailor-web)
 
-- **Status:** Currently being improved and refined. The source code and public showcase will be made visible at the final stage, once the project is ready for release.
+### 🌍 Christian Educators Global Network — Live
 
-### Synthetic Media Lab
-A research and development project exploring image processing and synthetic-media workflows.
+A website developed for the Christian Educators Global Network.
 
-- **Status:** In development; not presented as a completed or launched product.
-- **Repository:** [ai_video_swap](https://github.com/rolandelaigwu6-ui/ai_video_swap)
+- **Status:** Live and developed
+- **Source code:** [View repository](https://github.com/rolandelaigwu6-ui/christian_educators)
 
-### CampusFlow — Technical Support Ticket Manager
-Contributed to a collaborative Python command-line project for managing campus technical-support tickets.
+### 🖥️ Roland Portfolio — In development
 
-- My documented contribution includes ticket assignment, lifecycle workflow, work queues, reporting, and related tests.
-- **Repository:** [campusflow-next](https://github.com/rolandelaigwu6-ui/campusflow-next)
+A portfolio platform bringing together a public-facing website and a content-management experience.
 
-### Website for Hon. Dr. Nelson Alapa
-Developed a website for Hon. Dr. Nelson Alapa to support his online presence.
+- **Built with:** Next.js, React, TypeScript, Tailwind CSS, Python, FastAPI, PostgreSQL
+- **Source code:** [View repository](https://github.com/rolandelaigwu6-ui/roland-portfolio)
 
-- Website: [nelsonalapa.com](https://nelsonalapa.com)
+### 🔎 Web Vulnerability Scanner — Under improvement
 
-### NGO Website
-Developed a website for an NGO as part of my practical website development experience.
+A web security project intended to check websites for different kinds of vulnerabilities and help identify potential weaknesses.
 
-## 📚 What I'm Currently Improving
+- **Status:** Actively being improved; not yet released for public viewing.
 
-- Building and understanding RESTful APIs with Python and FastAPI
-- Backend authentication, authorization, and application security
-- Go programming and problem-solving
-- Frontend implementation and responsive user interfaces
-- Web application testing and secure coding practices
-- Writing readable, maintainable, and reusable code
+### 🧪 Synthetic Media Lab — In development
 
----
+An experimental project exploring image processing and synthetic-media workflows.
+
+- **Status:** In development; not presented as a finished product.
+- **Source code:** [View repository](https://github.com/rolandelaigwu6-ui/ai_video_swap)
+
+### 🎫 CampusFlow — Collaborative project
+
+Contributed to a campus technical-support ticket management project, including ticket assignment, workflow handling, reporting, and related tests.
+
+- **Source code:** [View repository](https://github.com/rolandelaigwu6-ui/campusflow-next)
+
+### 🌐 Other website work
+
+- **Hon. Dr. Nelson Alapa:** [nelsonalapa.com](https://nelsonalapa.com)
+- **NGO website:** Website development project
+
+## 📈 What I'm working on
+
+- Improving backend engineering and API design with Python.
+- Becoming more confident with Go and problem-solving.
+- Strengthening frontend implementation and responsive design.
+- Learning database design, authentication, and authorization.
+- Practising web application testing and secure coding.
+- Making my projects easier to use, maintain, and understand.
 
 ## 🎓 Education
 
 **Destiny Academy**
 
-I have completed my studies at Destiny Academy. I do not list a specific course or technical qualification because I have not identified one to include.
+I have studied at Destiny Academy. I have not listed a specific technical qualification or course here.
+
+## 📬 Let's connect
+
+I welcome conversations about software development, internship opportunities, project collaboration, and learning from other developers.
+
+- **Email:** [rolandelaigwu6@gmail.com](mailto:rolandelaigwu6@gmail.com)
+- **GitHub:** [@rolandelaigwu6-ui](https://github.com/rolandelaigwu6-ui)
 
 ---
 
-## 🤝 Connect With Me
+<div align="center">
 
-- **GitHub:** [rolandelaigwu6-ui](https://github.com/rolandelaigwu6-ui)
-- **Email:** rolandelaigwu6@gmail.com
+*Learn deliberately. Build consistently. Improve with every project.*
 
-I am open to learning opportunities, constructive feedback, and collaboration on suitable software development projects.
+**Thanks for visiting my profile!** ⭐
 
----
-
-> Great software is built by understanding problems, learning continuously, and taking responsibility for the quality and security of the solutions we create.
-
-<p align="center">
-  ⭐ <b>Keep Learning. Keep Building. Keep Growing.</b> ⭐
-</p>
+</div>
