@@ -20,7 +20,7 @@ Since 2024, I've been developing my skills through structured learning, hands-on
 - 🎯 **Career goal:** Full-Stack Developer Internship
 - 💻 **Current focus:** Python, Go, backend development, frontend development, and application security
 - 🔐 **Security practice:** Web application vulnerability testing and introductory penetration-testing workflows using tools such as Burp Suite and Nmap
-- 🧪 **Project work:** A web vulnerability scanner and website projects for a client and an NGO
+- 🧪 **Project work:** A web vulnerability scanner currently undergoing further development and improvement, alongside website projects for a client and an NGO
 - 📚 **Learning approach:** Building projects, testing what I learn, and improving through feedback
 
 I am still growing as an engineer and aim to represent my experience honestly. My strongest current interests are backend development and cybersecurity, while I continue developing the broader skills needed for full-stack work.
@@ -53,7 +53,7 @@ The proficiency labels below reflect the levels I have reported and had verified
 - Web application vulnerability testing
 - Practical use of Burp Suite and Nmap
 - Identifying and investigating common website security weaknesses
-- Developing a web vulnerability scanner project
+- Developing and improving a web vulnerability scanner
 
 These are practical learning areas; I do not present them as professional security certifications or independent production penetration-testing engagements.
 
@@ -62,7 +62,9 @@ These are practical learning areas; I do not present them as professional securi
 ## 🚀 Selected Projects & Practical Work
 
 ### Web Vulnerability Scanner
-A project intended to check websites for different kinds of vulnerabilities and help identify potential security weaknesses.
+A web security project designed to check websites for different kinds of vulnerabilities and help identify potential security weaknesses.
+
+**Status:** Currently being improved and refined. The project source code and public showcase are intentionally not available yet; I plan to make them visible at the final stage, once the project is ready for release.
 
 ### Website for Hon. Dr. Nelson Alapa
 Built a website for Hon. Dr. Nelson Alapa to support his online presence.
